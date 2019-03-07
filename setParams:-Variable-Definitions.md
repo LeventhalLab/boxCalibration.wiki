@@ -1,0 +1,25 @@
+Variable | Description | Default
+---|---|---
+allParams.calImageDir
+allParams.camParamFile
+allParams.saveMarkedImages
+allParams.markRadius
+allParams.colorList
+allParams.markOpacity
+allParams.makeWorldPts_fig
+allParams.threshStepSize
+allParams.diffThresh
+allParams.maxThresh
+allParams.minDirectCheckerboardArea
+allParams.maxDirectCheckerboardArea
+allParams.minMirrorCheckerboardArea
+allParams.maxMirrorCheckerboardArea
+allParams.maxDistFromMainBlob
+allParams.minSolidity
+allParams.SEsize
+allParams.ROIs
+allParams.mirrorOrientation
+allParams.direct_hsvThresh
+allParams.mirror_hsvThresh
+allParams.boardSize
+allParams.cb_spacing
